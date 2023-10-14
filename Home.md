@@ -61,7 +61,7 @@ Teldrive can store as much data as Telegram allows.
 
 ## Is Teldrive Safe
 
-Is my telegram account safe, how do i know developer is not getting my n**des? You don't. Man just read the code on github or hire a security expect if you are paranoid. (maybe the dev is watching your n**des).
+Is my telegram account safe, how do i know developer is not getting my n\*des? You don't. Man just read the code on github or hire a security expect if you are paranoid. (maybe the dev is watching your n\*des).
 
 ## Service Shutdown
 
