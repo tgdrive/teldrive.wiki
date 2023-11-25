@@ -9,7 +9,6 @@
 - [Security and Privacy](#security-and-privacy)
 - [Telegram Account Bans](#telegram-account-bans)
 - [Storage Limit](#storage-limit)
-- [Is Teldrive Safe](#is-teldrive-safe)
 - [Service Shutdown](#service-shutdown)
 - [Binary Installation](#binary-installation)
 - [teldrive.env Details](#teldrive.env-details)
@@ -58,10 +57,6 @@ As of now, there have been no instances of Telegram banning accounts for using T
 ## Storage Limit
 
 Teldrive can store as much data as Telegram allows.
-
-## Is Teldrive Safe
-
-Is my telegram account safe, how do i know developer is not getting my n\*des? You don't. Man just read the code on github or hire a security expect if you are paranoid. (maybe the dev is watching your n\*des).
 
 ## Service Shutdown
 
