@@ -88,7 +88,7 @@ Yes, you can use third-party downloaders like aria2, idm, fdm, etc.
 
 ## Rclone Configuration
 
-For Rclone integration with Teldrive, you'll need a separate Rclone version. Visit the GitHub page to compile Rclone for yourself.
+For Rclone integration with Teldrive, you'll need a separate Rclone version. Visit the GitHub page of modified rclone version mentioned in Readme.
 
 ## Migrating from **Drive
 
