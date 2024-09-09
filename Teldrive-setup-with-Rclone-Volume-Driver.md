@@ -17,7 +17,7 @@ This will expose port locally.Change ``api_host = http://localhost:8080`` in rcl
 ```bash
 docker plugin install ghcr.io/tgdrive/docker-volume-rclone --alias rclone --grant-all-permissions args="--allow-other" config=/etc/rclone cache=/var/cache
 ```
-**Note:** If you are using diff architecture, you can find all plugin tags [here](https://github.com/tgdrive/teldrive/pkgs/container/teldrive).Change rclone cache and config path acordingly
+**Note:** If you are using diff architecture, you can find all plugin tags [here](https://github.com/tgdrive/rclone/pkgs/container/docker-volume-rclone).Change rclone cache and config path acordingly
 
 ### Setting Up Jellyfin
 
