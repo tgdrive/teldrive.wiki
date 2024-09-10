@@ -47,7 +47,7 @@ volumes:
 Plex can be configured in a similar way.You can share teldrive volume to any contianer by using rclone volume driver.
 
 > [!IMPORTANT]
-> Don't use restart policy in compose file for auto restarting container that uses rclone volume driver.You have to use crontab job to start any container that use rclone volume after teldrive is up.
+> Don't use restart policy in compose file that uses rclone volume driver.You have to use crontab job to start any container that use rclone volume after teldrive is up.
 
 Add the following line to crontab to start jellyfin server after teldrive is up.Add 10-15 sec delay.
 
