@@ -54,11 +54,6 @@ is_container_running() {
   docker inspect -f '{{.State.Running}}' $container_name 2>/dev/null || echo "false"
 }
 
-restart_container() {
-  local container_name=$1
-  docker restart $container_name
-}
-
 POLL_INTERVAL=2
 
 CONTAINERS=("teldrive")
