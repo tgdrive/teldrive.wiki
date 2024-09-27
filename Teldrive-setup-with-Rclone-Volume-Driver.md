@@ -43,7 +43,7 @@ Plex can be configured in a similar way.You can share teldrive volume to any con
 > [!IMPORTANT]
 > Don't use restart policy in compose file that uses rclone volume driver.You have to use crontab job to start any container that use rclone volume after teldrive is up.
 
-Add the following script to crontab at startup
+Add the following script to crontab at startup.Change container name accodingly.
 
 ```bash
 #!/bin/bash
