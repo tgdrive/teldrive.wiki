@@ -10,7 +10,7 @@ services:
     image: ghcr.io/elevatedai/aria2-docker
     container_name: aria2c
     environment:
-      - RCLONE_REMOTE=remote
+      - RCLONE_REMOTE=teldrive
       - RCLONE_UPLOAD_REMOTE_PATH=/downloads # Path to upload files to remote
       - RPC_SECRET=secret # Aria2c RPC secret
     command: [./scripts/start.sh]
