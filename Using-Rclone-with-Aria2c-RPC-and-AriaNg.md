@@ -28,4 +28,4 @@ touch /path/to/aria2c/session/aria2.session # Change path accordingly
 chown -R 1000:1000 /path/to/aria2c/session # give write permission to user
 ```
 
-- Now go to https://aria.vercel.app and enter aria2c rpc url and `RPC_SECRET` in ariang settings.
+- Now go to https://aria.vercel.app and enter aria2c rpc url `http://localhost:6800` and `RPC_SECRET` in ariang settings.
